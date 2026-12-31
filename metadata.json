@@ -1,0 +1,6 @@
+{
+  "name": "V-CAM",
+  "description": "DSLR-inspired offline Android camera engineered with native Camera2 API, full-resolution capture, Live Photos, Pro controls, and built-in gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

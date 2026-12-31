@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vcam_pure_black">#050505</color>
+    <color name="vcam_charcoal">#111111</color>
+    <color name="vcam_graphite">#1B1B1B</color>
+    <color name="vcam_gold">#C7A66A</color>
+    <color name="vcam_soft_white">#F5F5F2</color>
+    <color name="vcam_muted_grey">#888888</color>
+</resources>

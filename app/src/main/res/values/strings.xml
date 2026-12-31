@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">V-CAM</string>
+    <string name="brand_wordmark">V-CAM</string>
+    <string name="brand_tagline">Precision Offline Camera</string>
+    <string name="cd_shutter">Capture photo</string>
+    <string name="cd_record_start">Start video recording</string>
+    <string name="cd_record_stop">Stop video recording</string>
+    <string name="cd_record_pause">Pause recording</string>
+    <string name="cd_record_resume">Resume recording</string>
+    <string name="cd_switch_camera">Switch camera</string>
+    <string name="cd_open_gallery">Open gallery</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_flash">Toggle flash</string>
+    <string name="cd_hdr">Toggle HDR</string>
+    <string name="cd_live_photo">Toggle Live Photo</string>
+    <string name="cd_grid">Cycle composition grid</string>
+    <string name="cd_timer">Cycle self timer</string>
+    <string name="cd_aspect_ratio">Cycle aspect ratio</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_share">Share media</string>
+    <string name="cd_delete">Delete media</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_info">Media details</string>
+    <string name="cd_play_motion">Play motion clip</string>
+    <string name="cd_export_still">Export still JPEG</string>
+    <string name="cd_export_motion">Export motion MP4</string>
+    <string name="error_no_camera">No compatible camera detected on this device.</string>
+    <string name="error_permission_denied">Camera permission is required to capture photos and videos.</string>
+    <string name="error_permission_permanent">Camera permission is disabled. Open app settings to grant access.</string>
+    <string name="error_storage_low">Available storage is critically low. Free up space to continue capturing.</string>
+</resources>
